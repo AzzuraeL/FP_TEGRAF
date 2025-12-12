@@ -1,3 +1,10 @@
+
+| No | Nama                      | NRP         |
+|----|---------------------------|-------------|
+| 1  | Farrel Aqilla Novianto    | 5025241015  |
+| 2  | Very Ardiansyah           | 5025241026  |
+| 3  | Uwais Achmad              | 5025241103  |
+
 # Knight's Tour Problem - Warnsdorff's Algorithm
 
 Program Python untuk menyelesaikan masalah Knight's Tour menggunakan algoritma heuristik Warnsdorff dengan visualisasi grafis.
@@ -19,7 +26,7 @@ pip install matplotlib
 
 ### Menjalankan Program
 ```bash
-python knights_tour.py
+python knight.py
 ```
 
 ### Output Program
@@ -274,8 +281,14 @@ Ubah bagian ini
 [4, 1, 13, 7, 0, 2, 8, 11, 3]
 ```
 
-### Hasil
+### Output
 
 * **LIS Length** → `4`
 * **LIS Subsequence** → `[4,7,8,11]`
   *(atau subsequence valid lainnya tergantung arah DP)*
+
+
+### Cara Menjalankan
+```bash
+python lism.py
+```
