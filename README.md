@@ -60,6 +60,10 @@ Program menghasilkan visualisasi dengan elemen berikut:
 - **Posisi Akhir**: Lingkaran merah
 - **Garis Penutup** (untuk closed tour): Garis merah putus-putus dari akhir ke awal
 
+CONTOH :
+
+<img width="2897" height="2973" alt="image" src="https://github.com/user-attachments/assets/0c98832e-1b75-4cba-a72f-9e847827e94c" />
+
 ## Algoritma Warnsdorff
 
 Algoritma heuristik Warnsdorff bekerja dengan prinsip:
@@ -171,21 +175,6 @@ Done! Check the generated PNG files.
 - `knights_tour_closed.png` - Gambar visualisasi closed tour (resolusi 300 DPI)
 - `knights_tour_open. png` - Gambar visualisasi open tour (resolusi 300 DPI)
 
-## Troubleshooting
-
-### Program Stuck di Loop
-Karena sifat acak dari algoritma, kadang program tidak menemukan solusi di percobaan pertama. Program akan otomatis mencoba lagi sampai menemukan solusi yang valid.
-
-### Error Import Matplotlib
-```bash
-# Install matplotlib
-pip install matplotlib
-
-# Atau dengan conda
-conda install matplotlib
-```
-
-
 ## Contoh Penggunaan Kode
 
 ### Memodifikasi untuk Posisi Awal Berbeda
@@ -211,7 +200,7 @@ Terdapat dua pendekatan umum yang digunakan:
 
 ---
 
-## 1. LIS Length — *O(n log n)* (Metode Patience Sorting)
+## 1. LIS Length
 
 Pendekatan ini menggunakan struktur list bernama **piles** (tumpukan), mirip dengan teknik “Patience Sorting”.
 
